@@ -48,15 +48,15 @@ export const ui: Record<Locale, UiCopy> = {
     nav: { label: 'Principal', about: 'Sobre mí', projects: 'Proyectos', contact: 'Contacto' },
     hero: {
       eyebrow: `Desarrollador · ${site.location.es}`,
-      lead: 'Predigo peleas, juego al molino y compongo lo-fi.',
+      lead: 'Lorem ipsum dolor sit amet',
       paragraph:
-        'Modelos predictivos, sistemas y experimentos de audio. Código abierto y, cuando se puede, una demo para probar.',
+        'Desarrollador y estudiante avanzado de Sistemas de Información. Acá está lo que hice y lo que fui aprendiendo.',
       links: { github: 'GitHub', email: 'Email', linkedin: 'LinkedIn' },
     },
     about: {
       title: 'Sobre mí',
-      p1: `Soy Santiago, desarrollador en ${site.location.es}. Trabajo en modelos predictivos, sistemas y experimentos de audio: desde un ensemble que predice peleas de UFC hasta un servidor que enruta SQL entre dos bases.`,
-      p2: 'Me gusta entender cómo funcionan las cosas por dentro y construir herramientas que se puedan usar. Casi todo lo que hago termina en un repositorio público; cuando tiene sentido, también en una demo.',
+      p1: `lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.`,
+      p2: 'lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
       nowLabel: 'Ahora',
       now: 'Modelos de fútbol, música generativa y algún experimento de sistemas.',
       toolsLabel: 'Herramientas',
@@ -95,8 +95,8 @@ export const ui: Record<Locale, UiCopy> = {
     },
     about: {
       title: 'About',
-      p1: `I'm Santiago, a developer based in ${site.location.en}. I work on predictive models, systems, and audio experiments: from an ensemble that predicts UFC fights to a server that routes SQL between two databases.`,
-      p2: 'I like understanding how things work inside and building tools people can actually use. Most of what I make ends up in a public repository; when it makes sense, in a demo too.',
+      p1: `lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.`,
+      p2: 'lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
       nowLabel: 'Now',
       now: 'Football models, generative music, and the occasional systems experiment.',
       toolsLabel: 'Tools',
