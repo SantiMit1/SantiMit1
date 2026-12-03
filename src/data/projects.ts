@@ -28,13 +28,13 @@ export const projects: Project[] = [
     es: {
       title: "UFC Fight Predictor",
       tagline: "Un ensemble que predice peleas de UFC.",
-      metric: "69% precisión, 0.7 AUC",
+      metric: "65% precisión, 0.7 AUC",
       note: "Stacking, calibración y SHAP",
     },
     en: {
       title: "UFC Fight Predictor",
       tagline: "An ensemble that predicts UFC fights.",
-      metric: "69% accuracy, 0.7 AUC",
+      metric: "65% accuracy, 0.7 AUC",
       note: "Stacking, calibration, and SHAP",
     },
   },
