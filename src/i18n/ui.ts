@@ -22,7 +22,6 @@ export interface UiCopy {
   };
   projects: {
     title: string;
-    count: string;
     labels: {
       status: string;
       metric: string;
@@ -65,7 +64,6 @@ export const ui: Record<Locale, UiCopy> = {
     },
     projects: {
       title: 'Proyectos',
-      count: '07',
       labels: {
         status: 'Estado',
         metric: 'Dato',
@@ -106,7 +104,6 @@ export const ui: Record<Locale, UiCopy> = {
     },
     projects: {
       title: 'Projects',
-      count: '07',
       labels: {
         status: 'Status',
         metric: 'Fact',
