@@ -9,7 +9,7 @@ export interface UiCopy {
     eyebrow: string;
     lead: string;
     paragraph: string;
-    links: { github: string; email: string };
+    links: { github: string; email: string, linkedin: string};
   };
   about: {
     title: string;
@@ -38,6 +38,7 @@ export interface UiCopy {
     lead: string;
     email: string;
     github: string;
+    linkedin: string;
   };
   footer: string;
 }
@@ -51,7 +52,7 @@ export const ui: Record<Locale, UiCopy> = {
       lead: 'Predigo peleas, juego al molino y compongo lo-fi.',
       paragraph:
         'Modelos predictivos, sistemas y experimentos de audio. Código abierto y, cuando se puede, una demo para probar.',
-      links: { github: 'GitHub', email: 'Email' },
+      links: { github: 'GitHub', email: 'Email', linkedin: 'LinkedIn' },
     },
     about: {
       title: 'Sobre mí',
@@ -60,7 +61,7 @@ export const ui: Record<Locale, UiCopy> = {
       nowLabel: 'Ahora',
       now: 'Modelos de fútbol, música generativa y algún experimento de sistemas.',
       toolsLabel: 'Herramientas',
-      tools: 'Python, Java, TypeScript, Astro, PostgreSQL, Firebird, Docker.',
+      tools: 'Python, Java, Javascript, SQL',
     },
     projects: {
       title: 'Proyectos',
@@ -80,6 +81,7 @@ export const ui: Record<Locale, UiCopy> = {
       lead: '¿Tenés una idea, una pregunta o un proyecto en mente? Escribime.',
       email: 'Escribime',
       github: 'GitHub',
+      linkedin: 'LinkedIn'
     },
     footer: `${site.location.es} · 2026`,
   },
@@ -91,7 +93,7 @@ export const ui: Record<Locale, UiCopy> = {
       lead: "I predict fights, play Nine Men's Morris, and compose lo-fi.",
       paragraph:
         "Predictive models, systems, and audio experiments. Open source, and a demo whenever there's something to try.",
-      links: { github: 'GitHub', email: 'Email' },
+      links: { github: 'GitHub', email: 'Email', linkedin: 'LinkedIn' },
     },
     about: {
       title: 'About',
@@ -100,7 +102,7 @@ export const ui: Record<Locale, UiCopy> = {
       nowLabel: 'Now',
       now: 'Football models, generative music, and the occasional systems experiment.',
       toolsLabel: 'Tools',
-      tools: 'Python, Java, TypeScript, Astro, PostgreSQL, Firebird, Docker.',
+      tools: 'Python, Java, Javascript, SQL',
     },
     projects: {
       title: 'Projects',
@@ -120,6 +122,7 @@ export const ui: Record<Locale, UiCopy> = {
       lead: 'Got an idea, a question, or a project in mind? Get in touch.',
       email: 'Email me',
       github: 'GitHub',
+      linkedin: 'LinkedIn',
     },
     footer: `${site.location.en} · 2026`,
   },
