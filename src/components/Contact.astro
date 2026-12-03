@@ -1,5 +1,4 @@
 ---
-import { site } from '../data/site';
 import { ui } from '../i18n/ui';
 
 interface Props {
@@ -15,10 +14,86 @@ const t = ui[lang];
 
   <p class="mt-4 max-w-xl text-muted">{t.contact.lead}</p>
 
-  <a
-    href={`mailto:${site.email}`}
-    class="mt-10 inline-block font-display text-3xl underline decoration-line underline-offset-8 transition-colors hover:text-accent hover:decoration-accent md:text-5xl"
+  <form
+    class="mt-10 max-w-xl space-y-6"
+    action="/api/contact"
+    method="post"
+    data-contact-form
+    data-sending={t.contact.form.sending}
+    data-success={t.contact.form.success}
+    data-error={t.contact.form.error}
   >
-    {t.contact.email}
-  </a>
+    <div class="grid gap-6 sm:grid-cols-2">
+      <label class="block">
+        <span class="text-sm text-muted">{t.contact.form.name}</span>
+        <input type="text" name="name" autocomplete="name" required maxlength="80" placeholder={t.contact.form.namePlaceholder}
+          class="mt-2 w-full border-b border-line bg-transparent py-2 text-ink placeholder:text-muted/60 focus:border-accent focus:outline-none" />
+      </label>
+      <label class="block">
+        <span class="text-sm text-muted">{t.contact.form.email}</span>
+        <input type="email" name="email" autocomplete="email" required maxlength="200" placeholder={t.contact.form.emailPlaceholder}
+          class="mt-2 w-full border-b border-line bg-transparent py-2 text-ink placeholder:text-muted/60 focus:border-accent focus:outline-none" />
+      </label>
+    </div>
+
+    <label class="block">
+      <span class="text-sm text-muted">{t.contact.form.message}</span>
+      <textarea name="message" rows="5" required maxlength="2000" placeholder={t.contact.form.messagePlaceholder}
+        class="mt-2 w-full resize-y border-b border-line bg-transparent py-2 text-ink placeholder:text-muted/60 focus:border-accent focus:outline-none"></textarea>
+    </label>
+
+    <div class="absolute -left-[9999px] h-0 w-0 overflow-hidden" aria-hidden="true">
+      <label>Website<input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-4">
+      <button type="submit" data-contact-submit
+        class="inline-flex items-center border border-ink bg-ink px-6 py-3 text-sm text-paper transition-colors hover:border-accent hover:bg-accent disabled:cursor-not-allowed disabled:opacity-60">
+        {t.contact.form.submit}
+      </button>
+      <p data-contact-status role="status" aria-live="polite" class="text-sm text-muted empty:hidden"></p>
+    </div>
+  </form>
 </section>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-contact-form]');
+  const status = document.querySelector<HTMLElement>('[data-contact-status]');
+  const submit = document.querySelector<HTMLButtonElement>('[data-contact-submit]');
+
+  if (form && status && submit) {
+    const originalLabel = submit.textContent ?? '';
+    const sendingLabel = form.dataset.sending ?? '';
+    const successLabel = form.dataset.success ?? '';
+    const errorLabel = form.dataset.error ?? '';
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (!form.reportValidity()) return;
+
+      submit.disabled = true;
+      submit.textContent = sendingLabel;
+      status.textContent = '';
+
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { accept: 'application/json' },
+        });
+
+        const result = (await response.json().catch(() => ({ ok: false }))) as { ok?: boolean };
+
+        if (!response.ok || !result.ok) throw new Error('contact request failed');
+
+        status.textContent = successLabel;
+        form.reset();
+      } catch {
+        status.textContent = errorLabel;
+      } finally {
+        submit.disabled = false;
+        submit.textContent = originalLabel;
+      }
+    });
+  }
+</script>

@@ -35,9 +35,20 @@ export interface UiCopy {
   contact: {
     title: string;
     lead: string;
-    email: string;
     github: string;
     linkedin: string;
+    form: {
+      name: string;
+      namePlaceholder: string;
+      email: string;
+      emailPlaceholder: string;
+      message: string;
+      messagePlaceholder: string;
+      submit: string;
+      sending: string;
+      success: string;
+      error: string;
+    };
   };
   footer: string;
 }
@@ -77,7 +88,18 @@ export const ui: Record<Locale, UiCopy> = {
     contact: {
       title: 'Contacto',
       lead: '¿Tenés una idea, una pregunta o un proyecto en mente? Escribime.',
-      email: 'Escribime',
+      form: {
+        name: 'Nombre',
+        namePlaceholder: 'Tu nombre',
+        email: 'Email',
+        emailPlaceholder: 'tu@email.com',
+        message: 'Mensaje',
+        messagePlaceholder: 'Contame qué tenés en mente…',
+        submit: 'Enviar',
+        sending: 'Enviando…',
+        success: '¡Listo! Recibí tu mensaje y te respondo pronto.',
+        error: 'No se pudo enviar. Probá de nuevo en un rato.',
+      },
       github: 'GitHub',
       linkedin: 'LinkedIn'
     },
@@ -117,7 +139,18 @@ export const ui: Record<Locale, UiCopy> = {
     contact: {
       title: 'Contact',
       lead: 'Got an idea, a question, or a project in mind? Get in touch.',
-      email: 'Email me',
+      form: {
+        name: 'Name',
+        namePlaceholder: 'Your name',
+        email: 'Email',
+        emailPlaceholder: 'you@email.com',
+        message: 'Message',
+        messagePlaceholder: 'Tell me what you have in mind…',
+        submit: 'Send',
+        sending: 'Sending…',
+        success: 'Done! I got your message and will reply soon.',
+        error: 'Could not send. Please try again later.',
+      },
       github: 'GitHub',
       linkedin: 'LinkedIn',
     },
