@@ -29,13 +29,13 @@ export const projects: Project[] = [
       title: "UFC Fight Predictor",
       tagline: "Un ensemble que predice peleas de UFC.",
       metric: "65% precisión, 0.7 AUC",
-      note: "Stacking, calibración y SHAP",
+      note: "Stacking (LightGBM, XGBoost y regresión logística) con features cronológicas sin lookahead, calibración de probabilidades y explicaciones SHAP.",
     },
     en: {
       title: "UFC Fight Predictor",
       tagline: "An ensemble that predicts UFC fights.",
       metric: "65% accuracy, 0.7 AUC",
-      note: "Stacking, calibration, and SHAP",
+      note: "Stacking (LightGBM, XGBoost and logistic regression) with leak-free chronological features, probability calibration and SHAP explanations.",
     },
   },
   {

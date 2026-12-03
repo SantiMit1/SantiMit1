@@ -110,9 +110,9 @@ export const ui: Record<Locale, UiCopy> = {
     nav: { label: 'Main', about: 'About', projects: 'Projects', contact: 'Contact' },
     hero: {
       eyebrow: `Developer · ${site.location.en}`,
-      lead: "I predict fights, play Nine Men's Morris, and compose lo-fi.",
+      lead: "lorem ipsum dolor sit amet, consectetur adipiscing elit.",
       paragraph:
-        "Predictive models, systems, and audio experiments. Open source, and a demo whenever there's something to try.",
+        "Developer and advanced Information Systems student. Here's what I did and what I learned.",
       links: { github: 'GitHub', email: 'Email', linkedin: 'LinkedIn' },
     },
     about: {
