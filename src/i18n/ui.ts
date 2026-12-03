@@ -38,7 +38,6 @@ export interface UiCopy {
     lead: string;
     email: string;
     github: string;
-    back: string;
   };
   footer: string;
 }
@@ -81,7 +80,6 @@ export const ui: Record<Locale, UiCopy> = {
       lead: '¿Tenés una idea, una pregunta o un proyecto en mente? Escribime.',
       email: 'Escribime',
       github: 'GitHub',
-      back: 'Volver arriba',
     },
     footer: `${site.location.es} · 2026`,
   },
@@ -122,7 +120,6 @@ export const ui: Record<Locale, UiCopy> = {
       lead: 'Got an idea, a question, or a project in mind? Get in touch.',
       email: 'Email me',
       github: 'GitHub',
-      back: 'Back to top',
     },
     footer: `${site.location.en} · 2026`,
   },
