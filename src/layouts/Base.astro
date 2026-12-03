@@ -1,0 +1,54 @@
+---
+import '../styles/global.css';
+import '../styles/motion.css';
+
+interface Props {
+  lang: 'es' | 'en';
+  title: string;
+  description: string;
+}
+
+const { lang, title, description } = Astro.props;
+
+const pathname = Astro.url.pathname;
+const basePath = pathname.replace(/^\/(es|en)(?=\/|$)/, '') || '/';
+const canonical = new URL(pathname, Astro.site);
+const alternate = (locale: string) => new URL(`/${locale}${basePath === '/' ? '/' : basePath}`, Astro.site);
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="es" href={alternate('es')} />
+    <link rel="alternate" hreflang="en" href={alternate('en')} />
+    <link rel="alternate" hreflang="x-default" href={alternate('es')} />
+    <meta name="theme-color" content="#f4f0e8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script is:inline>
+      document.documentElement.classList.add('js');
+      window.addEventListener('load', () => {
+        window.setTimeout(() => {
+          if (window.__portfolioReady) return;
+          document.documentElement.classList.remove('js');
+          document.querySelectorAll('[data-project-panel]').forEach((panel) => {
+            panel.inert = false;
+          });
+          document.querySelectorAll('[data-project-toggle]').forEach((toggle) => {
+            toggle.setAttribute('aria-expanded', 'true');
+          });
+        }, 500);
+      });
+    </script>
+  </head>
+  <body id="top">
+    <slot />
+    <script>
+      import '../scripts/reveal.ts';
+    </script>
+  </body>
+</html>

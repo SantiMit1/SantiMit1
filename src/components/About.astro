@@ -1,0 +1,30 @@
+---
+import { ui } from '../i18n/ui';
+
+interface Props {
+  lang: 'es' | 'en';
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+---
+
+<section id="about" class="mx-auto max-w-5xl px-6 py-20 md:py-28" data-reveal>
+  <h2 class="font-display text-3xl md:text-4xl">{t.about.title}</h2>
+
+  <div class="mt-8 grid max-w-3xl gap-6 md:grid-cols-2">
+    <p class="text-muted">{t.about.p1}</p>
+    <p class="text-muted">{t.about.p2}</p>
+  </div>
+
+  <dl class="mt-12 grid gap-8 border-t border-line pt-8 sm:grid-cols-2">
+    <div>
+      <dt class="text-xs uppercase tracking-[0.15em] text-muted">{t.about.nowLabel}</dt>
+      <dd class="mt-2 max-w-sm text-sm">{t.about.now}</dd>
+    </div>
+    <div>
+      <dt class="text-xs uppercase tracking-[0.15em] text-muted">{t.about.toolsLabel}</dt>
+      <dd class="mt-2 max-w-sm text-sm">{t.about.tools}</dd>
+    </div>
+  </dl>
+</section>

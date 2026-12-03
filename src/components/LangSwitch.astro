@@ -1,0 +1,17 @@
+---
+interface Props {
+  lang: 'es' | 'en';
+}
+
+const { lang } = Astro.props;
+const target = lang === 'es' ? 'en' : 'es';
+---
+
+<a
+  href={`/${target}/`}
+  hreflang={target}
+  data-lang-switch
+  class="text-xs uppercase tracking-[0.15em] text-muted transition-colors hover:text-ink"
+>
+  {target === 'es' ? 'ES' : 'EN'}
+</a>

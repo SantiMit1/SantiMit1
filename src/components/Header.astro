@@ -1,0 +1,33 @@
+---
+import { site } from '../data/site';
+import { ui } from '../i18n/ui';
+import LangSwitch from './LangSwitch.astro';
+
+interface Props {
+  lang: 'es' | 'en';
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+---
+
+<header class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-3 px-6 py-6">
+  <a
+    href={`/${lang}/`}
+    class="font-display text-sm tracking-tight transition-colors hover:text-accent sm:text-base"
+  >
+    {site.name}
+  </a>
+
+  <div class="flex items-center gap-5">
+    <nav
+      aria-label={t.nav.label}
+      class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted sm:gap-x-5 sm:text-sm"
+    >
+      <a href="#about" class="transition-colors hover:text-ink">{t.nav.about}</a>
+      <a href="#projects" class="transition-colors hover:text-ink">{t.nav.projects}</a>
+      <a href="#contact" class="transition-colors hover:text-ink">{t.nav.contact}</a>
+    </nav>
+    <LangSwitch lang={lang} />
+  </div>
+</header>

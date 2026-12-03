@@ -1,0 +1,18 @@
+---
+import { site } from '../data/site';
+import { ui } from '../i18n/ui';
+
+interface Props {
+  lang: 'es' | 'en';
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+---
+
+<footer class="mx-auto max-w-5xl border-t border-line px-6 py-8 text-sm text-muted">
+  <div class="flex flex-wrap items-center justify-between gap-2">
+    <span>{site.name}</span>
+    <span>{t.footer}</span>
+  </div>
+</footer>
