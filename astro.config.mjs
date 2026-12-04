@@ -7,7 +7,10 @@ export default defineConfig({
   i18n: {
     defaultLocale: 'es',
     locales: ['es', 'en'],
-    routing: { prefixDefaultLocale: true },
+    routing: { prefixDefaultLocale: false },
+  },
+  redirects: {
+    '/es': '/',
   },
   vite: { plugins: [tailwindcss()] },
   adapter: vercel(),

@@ -1,19 +1,29 @@
 ---
-// Redirect estático a la versión en español.
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import About from '../components/About.astro';
+import Projects from '../components/Projects.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+import { ui } from '../i18n/ui';
+
+const lang = 'es' as const;
+const t = ui[lang];
 ---
-<!doctype html>
-<html lang="es">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta http-equiv="refresh" content="0; url=/es/" />
-    <title>Portfolio — Santiago Mitidiero</title>
-    <link rel="canonical" href="https://santimit.dev.ar/es/" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  </head>
-  <body>
-    <p>
-      <a href="/es/">Ir al sitio</a>
-    </p>
-  </body>
-</html>
+
+<Base
+  lang={lang}
+  title="Santiago Mitidiero — Desarrollador"
+  description="Portafolio de Santiago Mitidiero: modelos predictivos, sistemas y experimentos de audio. Machine learning, Java y música generativa."
+>
+  <a class="skip-link" href="#main">{t.skip}</a>
+  <Header lang={lang} />
+  <main id="main">
+    <Hero lang={lang} />
+    <About lang={lang} />
+    <Projects lang={lang} />
+    <Contact lang={lang} />
+  </main>
+  <Footer lang={lang} />
+</Base>
