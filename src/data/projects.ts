@@ -133,13 +133,13 @@ export const projects: Project[] = [
     es: {
       title: "tailwind-tooltip",
       tagline: "Un plugin de tooltips para Tailwind. Archivado.",
-      metric: "+800 descargas",
-      note: "Compatible con Tailwind 3; no lo migré a la v4.",
+      metric: "+1k descargas",
+      note: "Compatible con Tailwind 3; jamas migrado a v4.",
     },
     en: {
       title: "tailwind-tooltip",
       tagline: "A Tailwind tooltip plugin. Archived.",
-      metric: "+800 downloads",
+      metric: "+1k downloads",
       note: "Built for Tailwind 3; never migrated to v4.",
     },
   },

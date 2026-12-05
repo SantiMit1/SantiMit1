@@ -9,7 +9,7 @@ export interface UiCopy {
     eyebrow: string;
     lead: string;
     paragraph: string;
-    links: { github: string; email: string, linkedin: string};
+    links: { github: string; linkedin: string };
   };
   about: {
     title: string;
@@ -58,20 +58,20 @@ export const ui: Record<Locale, UiCopy> = {
     skip: 'Saltar al contenido',
     nav: { label: 'Principal', about: 'Sobre mí', projects: 'Proyectos', contact: 'Contacto' },
     hero: {
-      eyebrow: `Desarrollador · ${site.location.es}`,
-      lead: 'Lorem ipsum dolor sit amet',
+      eyebrow: `Dev · ${site.location.es}`,
+      lead: 'A veces programo.',
       paragraph:
-        'Desarrollador y estudiante avanzado de Sistemas de Información. Acá está lo que hice y lo que fui aprendiendo.',
-      links: { github: 'GitHub', email: 'Email', linkedin: 'LinkedIn' },
+        'Acá está lo que hice y lo que fui aprendiendo.',
+      links: { github: 'GitHub', linkedin: 'LinkedIn' },
     },
     about: {
       title: 'Sobre mí',
-      p1: `lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.`,
-      p2: 'lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+      p1: `No tengo un método muy serio: agarro una idea, la doy vueltas y la llevo hasta que algo funcione. Si no funciona, la dejo y paso a otra cosa.`,
+      p2: 'Lo que hay acá son proyectos que hice por mi cuenta, sin cliente ni apuro. Algunos quedaron prolijos; otros están para abrirlos, probarlos y ver qué pasa.',
       nowLabel: 'Ahora',
-      now: 'Modelos de fútbol, música generativa y algún experimento de sistemas.',
+      now: '',
       toolsLabel: 'Herramientas',
-      tools: 'Python, Java, Javascript, SQL',
+      tools: 'Python, Java, Javascript, React',
     },
     projects: {
       title: 'Proyectos',
@@ -87,7 +87,7 @@ export const ui: Record<Locale, UiCopy> = {
     },
     contact: {
       title: 'Contacto',
-      lead: '¿Tenés una idea, una pregunta o un proyecto en mente? Escribime.',
+      lead: '¿Tenés una idea o un proyecto en mente? Escribime.',
       form: {
         name: 'Nombre',
         namePlaceholder: 'Tu nombre',
@@ -101,28 +101,28 @@ export const ui: Record<Locale, UiCopy> = {
         error: 'No se pudo enviar. Probá de nuevo en un rato.',
       },
       github: 'GitHub',
-      linkedin: 'LinkedIn'
+      linkedin: 'LinkedIn',
     },
-    footer: `${site.location.es} · 2026`,
+    footer: `${site.location.es} · ${new Date().getFullYear()}`,
   },
   en: {
     skip: 'Skip to content',
     nav: { label: 'Main', about: 'About', projects: 'Projects', contact: 'Contact' },
     hero: {
       eyebrow: `Developer · ${site.location.en}`,
-      lead: "lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      lead: "Sometimes I code.",
       paragraph:
-        "Developer and advanced Information Systems student. Here's what I did and what I learned.",
-      links: { github: 'GitHub', email: 'Email', linkedin: 'LinkedIn' },
+        "Here's what I did and what I learned.",
+      links: { github: 'GitHub', linkedin: 'LinkedIn' },
     },
     about: {
       title: 'About',
-      p1: `lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.`,
-      p2: 'lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+      p1: `I don't have a very serious method: I take an idea, kick it around, and keep going until something works. If it doesn't, I drop it and move on.`,
+      p2: "What you'll find here are projects I built on my own, with no client and no rush. Some came out clean; others are just there to open, try, and see what happens.",
       nowLabel: 'Now',
-      now: 'Football models, generative music, and the occasional systems experiment.',
+      now: '',
       toolsLabel: 'Tools',
-      tools: 'Python, Java, Javascript, SQL',
+      tools: 'Python, Java, Javascript, React',
     },
     projects: {
       title: 'Projects',
@@ -138,7 +138,7 @@ export const ui: Record<Locale, UiCopy> = {
     },
     contact: {
       title: 'Contact',
-      lead: 'Got an idea, a question, or a project in mind? Get in touch.',
+      lead: 'Got an idea or a project in mind? Get in touch.',
       form: {
         name: 'Name',
         namePlaceholder: 'Your name',
@@ -154,6 +154,6 @@ export const ui: Record<Locale, UiCopy> = {
       github: 'GitHub',
       linkedin: 'LinkedIn',
     },
-    footer: `${site.location.en} · 2026`,
+    footer: `${site.location.en} · ${new Date().getFullYear()}`,
   },
 };

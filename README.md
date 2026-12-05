@@ -1,11 +1,11 @@
 ## 👋 Qué onda, soy Santi
 
-Estudio de **Sistemas de Información**. A veces convierto lo que me interesa fuera de la compu en proyectos.
+Estudio **Sistemas de Información**. A veces convierto lo que me interesa fuera de la compu en proyectos.
 
-<!-- <p align="center">
+<p align="center">
   <a href="https://www.linkedin.com/in/smitidiero/">LinkedIn</a> ·
-  <a href="#">Portfolio</a>
-</p> -->
+  <a href="https://santimit.dev.ar">Portfolio</a>
+</p>
 
 ## 🧰 Con qué laburo
 
@@ -32,9 +32,9 @@ Música generativa sin samples, armada con cadenas de Markov.
 · [Escuchala](https://santimit1.github.io/lofi/)
 
 **🧩 [tailwind-tooltip](https://github.com/SantiMit1/tailwind-tooltip)** · `JavaScript`
-Una vez publiqué un paquete npm y tuvo `+1k descargas` · [npm](https://www.npmjs.com/package/tailwind-tooltip)
+Una vez publiqué un paquete npm que tuvo `+1k descargas` · [Este](https://tailwind-tooltip.vercel.app)
 
-## 📈 Unos numeros
+## 📈 Unos números
 
 <div align="center">
 
