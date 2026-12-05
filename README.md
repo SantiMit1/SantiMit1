@@ -1,6 +1,6 @@
 ## 👋 Qué onda, soy Santi
 
-Desarrollador y estudiante de **Sistemas de Información**. A veces convierto lo que me interesa fuera de la compu en proyectos.
+Estudio de **Sistemas de Información**. A veces convierto lo que me interesa fuera de la compu en proyectos.
 
 <!-- <p align="center">
   <a href="https://www.linkedin.com/in/smitidiero/">LinkedIn</a> ·
