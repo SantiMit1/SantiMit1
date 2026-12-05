@@ -59,7 +59,7 @@ export const ui: Record<Locale, UiCopy> = {
     nav: { label: 'Principal', about: 'Sobre mí', projects: 'Proyectos', contact: 'Contacto' },
     hero: {
       eyebrow: `Dev · ${site.location.es}`,
-      lead: 'A veces programo.',
+      lead: 'A veces codeo.',
       paragraph:
         'Acá está lo que hice y lo que fui aprendiendo.',
       links: { github: 'GitHub', linkedin: 'LinkedIn' },
