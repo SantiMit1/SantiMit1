@@ -66,8 +66,8 @@ export const ui: Record<Locale, UiCopy> = {
     },
     about: {
       title: 'Sobre mí',
-      p1: `No tengo un método muy serio: agarro una idea, la doy vueltas y la llevo hasta que algo funcione. Si no funciona, la dejo y paso a otra cosa.`,
-      p2: 'Lo que hay acá son proyectos que hice por mi cuenta, sin cliente ni apuro. Algunos quedaron prolijos; otros están para abrirlos, probarlos y ver qué pasa.',
+      p1: `No tengo un método muy serio: agarro una idea, la doy vueltas y la llevo hasta que algo funcione. Si me aburro, la dejo y paso a otra cosa.`,
+      p2: 'Lo que hay acá son proyectos que hice por mi cuenta, sin cliente ni apuro. Algunos quedaron prolijos, otros no tanto, pero funcionan',
       nowLabel: 'Ahora',
       now: '',
       toolsLabel: 'Herramientas',
@@ -117,8 +117,8 @@ export const ui: Record<Locale, UiCopy> = {
     },
     about: {
       title: 'About',
-      p1: `I don't have a very serious method: I take an idea, kick it around, and keep going until something works. If it doesn't, I drop it and move on.`,
-      p2: "What you'll find here are projects I built on my own, with no client and no rush. Some came out clean; others are just there to open, try, and see what happens.",
+      p1: `I don't have a very serious method: I take an idea, kick it around, and keep going until something works. If I get bored, I leave it and move on to something else.`,
+      p2: "What you'll find here are projects I built on my own, with no client and no rush. Some came out clean and polished, others not so much, but they work.",
       nowLabel: 'Now',
       now: '',
       toolsLabel: 'Tools',
