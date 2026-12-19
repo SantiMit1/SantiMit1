@@ -25,7 +25,7 @@ Ensemble de stacking (LightGBM + XGBoost + regresión logística) que predice pe
 
 **⚽ [Predicción Mundial 2026](https://github.com/SantiMit1/prediccion-mundial-2026)** · `Python`
 Modelo de Poisson para resultados de partidos, entrenado sobre partidos reales.
-`71/100 aciertos 1X2` en el backtest
+`71/100 aciertos 1X2` en el backtest · [Resultados](https://santimit1.github.io/prediccion-mundial-2026/)
 
 **🎧 [LoFi Gen](https://github.com/SantiMit1/lofi)** · `JavaScript` · `Web Audio API`
 Música generativa sin samples, armada con cadenas de Markov.
