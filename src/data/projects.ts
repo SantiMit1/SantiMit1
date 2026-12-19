@@ -41,7 +41,7 @@ export const projects: Project[] = [
   {
     slug: "prediccion-mundial-2026",
     stack: ["Python"],
-    links: { repo: "https://github.com/SantiMit1/prediccion-mundial-2026" },
+    links: { repo: "https://github.com/SantiMit1/prediccion-mundial-2026", demo: "https://santimit1.github.io/prediccion-mundial-2026/" },
     es: {
       title: "Predicción Mundial 2026",
       tagline: "Predije resultados del mundial usando Poisson",
