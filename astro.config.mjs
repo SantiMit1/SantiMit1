@@ -1,5 +1,4 @@
-import { defineConfig, envField } from 'astro/config';
-import vercel from '@astrojs/vercel';
+import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
@@ -13,11 +12,4 @@ export default defineConfig({
     '/es': '/',
   },
   vite: { plugins: [tailwindcss()] },
-  adapter: vercel(),
-  env: {
-    schema: {
-      TELEGRAM_BOT_TOKEN: envField.string({ context: 'server', access: 'secret', optional: true }),
-      TELEGRAM_CHAT_ID: envField.string({ context: 'server', access: 'secret', optional: true }),
-    },
-  },
 });
